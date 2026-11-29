@@ -3,10 +3,10 @@
 Multiclass classification project for tomato plant leaf diseases using leaf images.
 
 ## 📝 Authors
-- Marco Caruso   
-- Silvia Giannetti   
-- Giacomo Alberto Napolitano 
-- Federico Silvi   
+- Anil Karande 
+- Gayatri Shinde   
+- Gayatri Kurhade
+- Bhakti Kulkarni 
 
 
 ---
